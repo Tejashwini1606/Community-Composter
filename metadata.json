@@ -1,0 +1,6 @@
+{
+  "name": "Sort, Sustain, Share",
+  "description": "A community sustainability platform connecting waste generators with local composters to minimize landfill contributions.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}

@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-sage-50: #f4f6f3;
+  --color-sage-100: #e9ede7;
+  --color-sage-200: #d3dccf;
+  --color-sage-300: #adc1a7;
+  --color-sage-400: #819f79;
+  --color-sage-500: #5e7a57;
+  --color-sage-600: #4a6144;
+  --color-sage-700: #3b4d37;
+  --color-sage-800: #2d4a22;
+  --color-sage-900: #1a2e15;
+}
+
+@layer base {
+  body {
+    @apply bg-[#fcfcfc] text-[#1e293b];
+  }
+}
+
+.glass-card {
+  @apply bg-white/90 backdrop-blur-xl border border-slate-200/80 shadow-2xl shadow-slate-200/50 rounded-[40px];
+}
+
+.input-large {
+  @apply bg-slate-50 border border-slate-200 px-5 py-4 rounded-2xl w-full text-base transition-all duration-300;
+}
+
+.input-large:focus {
+  @apply border-sage-800 bg-white outline-none ring-2 ring-sage-800/20;
+}
+
+.btn-sage {
+  @apply bg-sage-800 text-white transition-all duration-400;
+}
+
+.btn-sage:hover {
+  @apply bg-sage-900 -translate-y-0.5 shadow-lg shadow-sage-800/20;
+}
